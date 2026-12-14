@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Provenance: AKG-OSS-2026
+export const PROVENANCE_ID = "AKG-OSS-2026";
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
